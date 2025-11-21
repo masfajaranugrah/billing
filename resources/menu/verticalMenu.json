@@ -1,0 +1,364 @@
+{
+  "menu": [
+    {
+      "menuHeader": "Data Karyawan",
+      "roles": "administrasi"
+    },
+    {
+      "name": "Karyawan",
+      "icon": "menu-icon tf-icons ri-user-line",
+      "slug": "app-user",
+      "roles": "administrasi",
+      "submenu": [
+        {
+          "url": "/dashboard/admin/employees",
+          "name": "List",
+          "slug": "app-user-list",
+          "roles": "administrasi"
+        },
+        {
+          "url": "/dashboard/admin/employees/upload/data",
+          "name": "Upload Excel",
+          "slug": "app-user-list",
+          "roles": "administrasi"
+        }
+      ]
+    },
+    {
+      "menuHeader": "Data Pelanggan",
+      "roles": [
+        "administrasi",
+        "customer_service"
+      ]
+    },
+    {
+      "name": "Pelanggan",
+      "icon": "menu-icon tf-icons ri-user-line",
+      "slug": "app-user",
+      "roles": [
+        "administrasi",
+        "customer_service"
+      ],
+      "submenu": [
+        {
+          "url": "/dashboard/admin/pelanggan",
+          "name": "List",
+          "slug": "app-user-list",
+          "roles": [
+            "administrasi",
+            "customer_service"
+          ]
+        },
+        {
+          "url": "/dashboard/admin/pelanggan/upload/data",
+          "name": "Upload Excel",
+          "slug": "app-user-list",
+          "roles": [
+            "administrasi",
+            "customer_service"
+          ]
+        }
+      ]
+    },
+    {
+      "menuHeader": "Data Paket",
+      "roles": "administrasi"
+    },
+    {
+      "name": "Paket",
+      "icon": "menu-icon tf-icons ri-user-line",
+      "slug": "app-user",
+      "roles": "administrasi",
+      "submenu": [
+        {
+          "url": "/dashboard/admin/paket",
+          "name": "List",
+          "slug": "app-user-list",
+          "roles": "administrasi"
+        },
+        {
+          "url": "/dashboard/admin/paket/create",
+          "name": "Add Paket",
+          "slug": "app-user-list",
+          "roles": "administrasi"
+        }
+      ]
+    },
+    {
+      "menuHeader": "Data Akun",
+      "roles": [
+        "administrasi",
+        "customer_service"
+      ]
+    },
+    {
+      "name": "Akun",
+      "icon": "menu-icon tf-icons ri-user-line",
+      "slug": "app-user",
+      "roles": [
+        "administrasi",
+        "customer_service"
+      ],
+      "submenu": [
+        {
+          "url": "/dashboard/admin/users",
+          "name": "List",
+          "slug": "app-user-list",
+          "roles": [
+            "administrasi",
+            "customer_service"
+          ]
+        }
+      ]
+    },
+    {
+      "menuHeader": "Data Ticket",
+      "roles": "customer_service"
+    },
+    {
+      "name": "Ticket",
+      "icon": "menu-icon tf-icons ri-user-line",
+      "slug": "app-user",
+      "roles": "customer_service",
+      "submenu": [
+        {
+          "url": "/dashboard/cs/tickets",
+          "name": "List",
+          "slug": "app-user-list",
+          "roles": "customer_service"
+        }
+      ]
+    },
+    {
+      "menuHeader": "History",
+      "roles": "customer_service"
+    },
+    {
+      "name": "History Ticket",
+      "icon": "menu-icon tf-icons ri-user-line",
+      "slug": "app-user",
+      "roles": "customer_service",
+      "submenu": [
+        {
+          "url": "/dashboard/admin/history/tickets",
+          "name": "History Ticket",
+          "slug": "app-user-list",
+          "roles": "customer_service"
+        },
+        {
+          "url": "/dashboard/admin/history/login",
+          "name": "History Login",
+          "slug": "app-user-list",
+          "roles": "customer_service"
+        }
+      ]
+    },
+    {
+      "menuHeader": "Data Tagihan",
+      "roles": "administrasi"
+    },
+    {
+      "name": "Tagihan",
+      "icon": "menu-icon tf-icons ri-user-line",
+      "slug": "app-user",
+      "roles": "administrasi",
+      "submenu": [
+        {
+          "url": "/dashboard/admin/tagihan",
+          "name": "List",
+          "slug": "app-user-list",
+          "roles": "administrasi"
+        },
+        {
+          "url": "/dashboard/admin/tagihan/proses",
+          "name": "Proses",
+          "slug": "app-user-list",
+          "roles": "administrasi"
+        },
+        {
+          "url": "/dashboard/admin/tagihan/lunas",
+          "name": "Arship pembayaran lunas",
+          "slug": "app-user-list",
+          "roles": "administrasi"
+        }
+      ]
+    },
+    {
+      "menuHeader": "Absensi",
+      "roles": [
+        "administrasi",
+        "customer_service",
+        "team"
+      ]
+    },
+    {
+      "name": "Absensi",
+      "icon": "menu-icon tf-icons ri-user-line",
+      "slug": "app-user",
+      "roles": [
+        "administrasi",
+        "customer_service",
+        "team"
+      ],
+      "submenu": [
+        {
+          "url": "/dashboard/admin/data/absensi",
+          "name": "List",
+          "slug": "app-user-list",
+          "roles": [
+            "administrasi",
+            "customer_service"
+          ]
+        },
+        {
+          "url": "/dashboard/admin/absensi",
+          "name": "Absensi",
+          "slug": "app-user-list",
+          "roles": [
+            "administrasi",
+            "customer_service",
+            "team"
+          ]
+        }
+      ]
+    },
+    {
+      "menuHeader": "Data Laporan",
+      "roles": "administrasi"
+    },
+    {
+      "name": "Laporan",
+      "icon": "menu-icon tf-icons ri-user-line",
+      "slug": "app-user",
+      "roles": "administrasi",
+      "submenu": [
+        {
+          "url": "/dashboard/admin/laporan/tagihan",
+          "name": "Laporan Tagihan",
+          "slug": "app-user-list",
+          "roles": "administrasi"
+        },
+        {
+          "url": "/dashboard/admin/laporan/tagihan/kwitansi",
+          "name": "Laporan Kuintasi",
+          "slug": "app-user-list",
+          "roles": "administrasi"
+        }
+      ]
+    },
+    {
+      "menuHeader": "Data Pekerjaan",
+      "roles": "team"
+    },
+    {
+      "name": "Pekerjaan",
+      "icon": "menu-icon tf-icons ri-user-line",
+      "slug": "app-user",
+      "roles": "team",
+      "submenu": [
+        {
+          "url": "/dashboard/teknisi/jobs",
+          "name": "pekerjaan",
+          "slug": "app-user-list",
+          "roles": "team"
+        }
+      ]
+    },
+    {
+      "menuHeader": "Data Pekerjaan Selesai",
+      "roles": "team"
+    },
+    {
+      "name": "Pekerjaan Selesai",
+      "icon": "menu-icon tf-icons ri-user-line",
+      "slug": "app-user",
+      "roles": "team",
+      "submenu": [
+        {
+          "url": "/dashboard/teknisi/jobs/approved-jobs",
+          "name": "selesai",
+          "slug": "app-user-list",
+          "roles": "team"
+        }
+      ]
+    },
+    {
+      "menuHeader": "Data Laba Masuk & Keluar",
+      "roles": "administrasi"
+    },
+    {
+      "name": "Laba",
+      "icon": "menu-icon tf-icons ri-user-line",
+      "slug": "app-user",
+      "roles": "administrasi",
+      "submenu": [
+        {
+          "url": "/dashboard/admin/incomes",
+          "name": "Masuk",
+          "slug": "app-user-list",
+          "roles": "administrasi"
+        },
+        {
+          "url": "/dashboard/admin/expenses",
+          "name": "Keluar",
+          "slug": "app-user-list",
+          "roles": "administrasi"
+        }
+      ]
+    },
+    {
+      "menuHeader": "Buku Besar",
+      "roles": "administrasi"
+    },
+    {
+      "name": "Buku Besar",
+      "icon": "menu-icon tf-icons ri-user-line",
+      "slug": "app-user",
+      "roles": "administrasi",
+      "submenu": [
+        {
+          "url": "/dashboard/admin/pembukuan/masuk",
+          "name": "Masuk",
+          "slug": "app-user-list",
+          "roles": "administrasi"
+        },
+        {
+          "url": "/dashboard/admin/pembukuan/keluar",
+          "name": "Keluar",
+          "slug": "app-user-list",
+          "roles": "administrasi"
+        },
+        {
+          "url": "/dashboard/admin/pembukuan/total",
+          "name": "Total",
+          "slug": "app-user-list",
+          "roles": "administrasi"
+        }
+      ]
+    },
+    {
+      "menuHeader": "tagihan",
+      "roles": "customer"
+    },
+    {
+      "name": "Tagihan",
+      "icon": "menu-icon tf-icons ri-user-line",
+      "slug": "app-user",
+      "roles": "customer",
+      "submenu": [
+        {
+          "url": "dashboard/customer/tagihan",
+          "name": "Tagihan",
+          "slug": "app-user-list",
+          "roles": "customer"
+        },
+        {
+          "url": "/dashboard/customer/tagihan/selesai",
+          "name": "Tagihan Lunas",
+          "slug": "app-user-list",
+          "roles": "customer"
+        }
+      ]
+    }
+  ]
+}
